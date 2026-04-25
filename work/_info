@@ -1,0 +1,175 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R0
+R1
+!s12c _opt
+R1
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 dC:/Users/ERDEM/AppData/Local/quartus/riscvmulti
+T_opt
+!i145 1
+!i144 0
+!s110 1777116989
+VnZAWfMZ5^7PjbnJZNZITm0
+Z3 04 9 4 work testbench fast 0
+=1-c03532eb0c51-69eca73c-17-4260
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+Z6 !s124 OEM10U5 
+Z7 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+Z8 tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+Z9 OL;O;2025.2;82
+R2
+T_opt1
+!i145 1
+!i144 0
+!s110 1777117216
+V>F9a0D@a:7Xm3TF;_Jclz0
+R3
+=1-c03532eb0c51-69eca81f-2b1-3758
+R1
+R4
+R5
+R6
+R7
+o-quiet -auto_acc_if_foreign -work work +acc
+R8
+n@_opt1
+R9
+valudec
+Z10 2aludec.sv|controller.sv|instrdec.sv|mainfsm.sv|testbench.sv
+Z11 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z12 !s110 1777117206
+!i10b 1
+!s100 DoT`n;9T<DADe^k`h58:>1
+I1kZe7DROaUhUbch3l?hBN1
+S1
+R2
+w1777117194
+8aludec.sv
+Faludec.sv
+!i122 2
+L0 1 29
+Z13 VDg1SIo80bB@j0V0VzS_@n1
+Z14 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z15 !s108 1777117206.000000
+Z16 !s107 testbench.sv|mainfsm.sv|instrdec.sv|controller.sv|aludec.sv|
+Z17 !s90 -reportprogress|300|aludec.sv|controller.sv|instrdec.sv|mainfsm.sv|testbench.sv|
+!i113 0
+Z18 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z19 tCvgOpt 0 defaultOptions 1085333592
+vcontroller
+R10
+R11
+R12
+!i10b 1
+!s100 MBOe[eVYgnNzC;8YnEjYX3
+IR5dil@5>iJLJX9zgmVX1@1
+S1
+R2
+w1777116961
+8controller.sv
+Fcontroller.sv
+!i122 2
+L0 1 57
+R13
+R14
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R18
+R19
+vinstrdec
+R10
+R11
+R12
+!i10b 1
+!s100 HUf4LkRJCn=P91oUT>YNe0
+I>oBoTYMJKUB8KcQS5U4=J1
+S1
+R2
+w1777115930
+8instrdec.sv
+Finstrdec.sv
+!i122 2
+L0 1 14
+R13
+R14
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R18
+R19
+vmainfsm
+R10
+R11
+R12
+!i10b 1
+!s100 >Y5Hg6AaHgD[l?E1^C:FW0
+I:Z>RbD>OTIPY7C11O39_60
+S1
+R2
+w1777115872
+8mainfsm.sv
+Fmainfsm.sv
+!i122 2
+L0 1 141
+R13
+R14
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R18
+R19
+vtestbench
+R10
+R11
+R12
+!i10b 1
+!s100 8<V;FofKTfbVa_KFoU?fP3
+IL633JMJ<;RaRh52o3gK^U1
+S1
+R2
+w1777116128
+8testbench.sv
+Ftestbench.sv
+!i122 2
+L0 6 80
+R13
+R14
+r1
+!s85 0
+31
+R15
+R16
+R17
+!i113 0
+R18
+R19

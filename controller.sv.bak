@@ -1,0 +1,57 @@
+module controller (
+    input  logic       clk, [cite: 17, 18]
+    input  logic       reset, [cite: 19, 20, 21]
+    input  logic [6:0] op, [cite: 22, 23, 24]
+    input  logic [2:0] funct3, [cite: 25, 26]
+    input  logic       funct7b5, [cite: 27, 28]
+    input  logic       zero, [cite: 29, 30]
+    output logic [1:0] immsrc, [cite: 31, 32]
+    output logic [1:0] alusrca, alusrcb, [cite: 33, 34, 35]
+    output logic [1:0] resultsrc, [cite: 36, 37]
+    output logic       adrsrc, [cite: 38, 39]
+    output logic [2:0] alucontrol, [cite: 40]
+    output logic       irwrite, pcwrite, [cite: 41, 42, 44]
+    output logic       regwrite, memwrite [cite: 43, 45]
+);
+
+    // Internal signals for wires between sub-modules
+    logic [1:0] aluop;
+    logic       branch;
+    logic       pcupdate;
+
+    // Instantiate the Main FSM [cite: 111, 112]
+    mainfsm fsm (
+        .clk(clk),
+        .reset(reset),
+        .op(op),
+        .pcupdate(pcupdate),
+        .branch(branch),
+        .regwrite(regwrite),
+        .memwrite(memwrite),
+        .irwrite(irwrite),
+        .resultsrc(resultsrc),
+        .alusrcb(alusrcb),
+        .alusrca(alusrca),
+        .adrsrc(adrsrc),
+        .aluop(aluop)
+    );
+
+    // Instantiate the ALU Decoder [cite: 119]
+    aludec ad (
+        .opb5(op[5]),
+        .funct3(funct3),
+        .funct7b5(funct7b5),
+        .ALUOp(aluop),
+        .ALUControl(alucontrol)
+    );
+
+    // Instantiate the Instruction Decoder [cite: 121, 123]
+    instrdec id (
+        .op(op),
+        .ImmSrc(immsrc)
+    );
+
+    // PCWrite Logic based on the top right of Figure 1 [cite: 102-105]
+    assign pcwrite = pcupdate | (branch & zero);
+
+endmodule

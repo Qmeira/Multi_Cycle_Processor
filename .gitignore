@@ -1,0 +1,25 @@
+# Questa / ModelSim Simulation Files
+work/
+transcript
+*.wlf
+modelsim.ini
+
+# Quartus Build Directories
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Quartus Report and Temporary Files
+*.rpt
+*.summary
+*.done
+*.smsg
+*.jdi
+*.pin
+*.qws
+*.bak
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
